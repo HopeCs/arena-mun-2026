@@ -165,12 +165,17 @@ export default function Committees() {
   );
 }
 
+// Committees ana sayfanızdaki (page.tsx) fonksiyonu bununla değiştir kanka
 function CommitteeCard({ komite, isLast }: { komite: any, isLast?: boolean }) {
+  // Bu satır "UN Women" -> "unwomen" yapar, klasör isminle eşleşir.
+  const slug = komite.ad.toLowerCase().trim().replace(/\s+/g, '-');
+
   return (
     <Link 
-      href={`/committees/${komite.ad.toLowerCase().replace(/\s+/g, '-')}`}
+      href={`/committees/${slug}`}
       className={`group relative h-[400px] md:h-[450px] rounded-[3rem] overflow-hidden border border-white/5 hover:border-blue-500/30 transition-all duration-700 shadow-2xl bg-white/[0.01] backdrop-blur-sm ${isLast ? 'md:col-span-2 md:max-w-xl md:mx-auto w-full' : ''}`}
     >
+      {/* Kart içeriği aynı kalıyor... */}
       <div className="absolute inset-0 z-0">
         <Image src={komite.resim} alt={komite.ad} fill className="object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-1000 opacity-20 group-hover:opacity-40" />
         <div className="absolute inset-0 bg-gradient-to-t from-[#0a111a] via-transparent to-transparent" />

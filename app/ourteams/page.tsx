@@ -47,7 +47,7 @@ export default function OurTeams() {
   const departmentalHeads = [
     { ad: "Bilge", soyad: "BAŞARDI", unvan: "Head of PR", foto: "/resim/bilge.jpeg" },
     { ad: "Alperen", soyad: "ÇİFCİ", unvan: "Head of Media", foto: "/resim/apo.jpeg" },
-    { ad: "Zülal & Zeycan", soyad: "PRESS TEAM", unvan: "Co-Head of Press", foto: "/resim/press.jpeg" },
+    { ad: "Amine Zülal Berkcan & Zehra KABAK", soyad: "PRESS TEAM", unvan: "Co-Head of Press", foto: "/resim/press.jpeg" },
     { ad: "Fatih", soyad: "ALTAY", unvan: "Head of Finance", foto: "/resim/fatih.jpeg" },
     { ad: "Egemen", soyad: "TEKİN", unvan: "Head of Logistics", foto: "/resim/egemen.jpeg" },
     { ad: "Furkan", soyad: "EZEN", unvan: "Head of Security", foto: "/resim/furkan.jpeg" },

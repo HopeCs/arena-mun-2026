@@ -290,50 +290,33 @@ export default function Home() {
         </p>
       </footer>
 
-      {/* Mobile Menu (Gelişmiş versiyondan kopyalandı) */}
-      {/* Mobile Menu - Redesign */}
-<div className={`fixed inset-0 z-[200] bg-[#0a111a] backdrop-blur-3xl transition-all duration-[800px] ease-[cubic-bezier(0.85,0,0.15,1)] ${isMenuOpen ? 'translate-x-0 opacity-100' : 'translate-x-full opacity-0'} md:hidden flex flex-col items-center justify-center`}>
-  
-  {/* Arka Planda Fluluğu Artırılmış Devasa Logo Silüeti */}
-  <div className="absolute inset-0 flex items-center justify-center opacity-[0.03] pointer-events-none">
-    <Image src="/logo.jpeg" alt="watermark" width={600} height={600} className="grayscale" />
-  </div>
-
-  {/* Kapat Butonu - Daha Modern */}
-  <button 
-    onClick={() => setIsMenuOpen(false)} 
-    className="absolute top-10 right-10 group flex items-center gap-2"
-  >
-    <span className="text-[10px] font-black tracking-[0.3em] text-blue-500/50 group-hover:text-blue-500 transition-colors">CLOSE</span>
-    <div className="w-10 h-10 flex items-center justify-center bg-white/5 border border-white/10 rounded-full group-hover:rotate-90 transition-transform duration-500">
-      <div className="relative w-4 h-4">
-        <div className="absolute top-1/2 left-0 w-full h-[2px] bg-white rotate-45" />
-        <div className="absolute top-1/2 left-0 w-full h-[2px] bg-white -rotate-45" />
-      </div>
-    </div>
-  </button>
-
-  {/* Menü Linkleri */}
-  {/* Mobile Menu - Animasyonlu Versiyon */}
-{/* Mobile Menu - Bug-Free Versiyon */}
+      {/* Mobile Menu - Optimized & High Performance */}
 <div 
-  className={`fixed inset-0 z-[200] bg-[#0a111a] transition-all duration-[600ms] ease-[cubic-bezier(0.22, 1, 0.36, 1)] 
+  className={`fixed inset-0 z-[200] bg-[#0a111a] transition-all duration-[500ms] cubic-bezier(0.16, 1, 0.3, 1) will-change-transform
     ${isMenuOpen 
       ? 'translate-x-0 opacity-100 pointer-events-auto' 
       : 'translate-x-full opacity-0 pointer-events-none'
     }`}
+  style={{ transform: isMenuOpen ? 'translateX(0) translateZ(0)' : 'translateX(100%) translateZ(0)' }}
 >
   
-  {/* Arka Plan Logo - Sadece Açılırken Zoom Yapsın */}
-  <div className={`absolute inset-0 flex items-center justify-center pointer-events-none transition-all duration-1000 
-    ${isMenuOpen ? 'scale-110 opacity-[0.05]' : 'scale-75 opacity-0'}`}>
-    <Image src="/logo.jpeg" alt="watermark" width={600} height={600} className="grayscale" />
+  {/* Arka Plan Logo - Performans için Scale animasyonu optimize edildi */}
+  <div className={`absolute inset-0 flex items-center justify-center pointer-events-none transition-opacity duration-700
+    ${isMenuOpen ? 'opacity-[0.03]' : 'opacity-0'}`}>
+    <Image 
+      src="/logo.jpeg" 
+      alt="watermark" 
+      width={400} 
+      height={400} 
+      className="grayscale"
+      priority // Mobilde hızlı yüklenmesi için
+    />
   </div>
 
   {/* Kapat Butonu */}
   <button 
     onClick={() => setIsMenuOpen(false)} 
-    className="absolute top-10 right-10 z-[210] p-4 group"
+    className="absolute top-8 right-8 z-[210] p-4 group active:scale-90 transition-transform"
   >
     <div className="flex flex-col items-end gap-1">
       <span className="text-[10px] font-black tracking-[0.3em] text-blue-500 mb-1">CLOSE</span>
@@ -342,67 +325,55 @@ export default function Home() {
     </div>
   </button>
 
- <div className="relative z-10 flex flex-col items-center justify-center h-full gap-8">
-  {['Home', 'Our Teams', 'Committees'].map((item, index) => (
-    <Link 
-      key={item} 
-      // BURASI KRİTİK: Our Teams ise '/teams' sayfasına git, değilse ID'ye kay
-      href={item === 'Our Teams' ? '/ourteams' : `#${item.toLowerCase().replace(/\s+/g, '')}`} 
-      
-      onClick={() => setIsMenuOpen(false)} // Menüyü kapatmayı unutma
-      className={`group relative transition-all duration-500
-        ${isMenuOpen 
-          ? 'opacity-100 translate-y-0 blur-0' 
-          : 'opacity-0 translate-y-10 blur-md'}`}
-      style={{ 
-        transitionDelay: isMenuOpen ? `${(index + 1) * 100}ms` : '0ms' 
-      }}
-    >
-      <div className="flex items-start">
-        <span className="text-blue-600/40 text-xs font-black italic mt-2 mr-4">
-          0{index + 1}
-        </span>
-        <span className="text-5xl font-black tracking-tighter uppercase group-hover:text-blue-500 transition-colors">
-          {item}
-        </span>
-      </div>
-    </Link>
-  ))}
-</div>
+  {/* Menü Linkleri - Link bazlı delay'ler performansı bozmaz */}
+  <div className="relative z-10 flex flex-col items-center justify-center h-full gap-6">
+    {['Home', 'Our Teams', 'Committees'].map((item, index) => (
+      <Link 
+        key={item} 
+        href={item === 'Our Teams' ? '/ourteams' : item === 'Committees' ? '/committees' : '/'} 
+        onClick={() => setIsMenuOpen(false)}
+        className={`group relative transition-all duration-500 ease-out
+          ${isMenuOpen 
+            ? 'opacity-100 translate-y-0 blur-0' 
+            : 'opacity-0 translate-y-8 blur-sm'}`}
+        style={{ 
+          transitionDelay: isMenuOpen ? `${index * 70 + 150}ms` : '0ms',
+          willChange: 'transform, opacity'
+        }}
+      >
+        <div className="flex items-start">
+          <span className="text-blue-600/40 text-[10px] font-black italic mt-2 mr-3">
+            0{index + 1}
+          </span>
+          <span className="text-4xl font-black tracking-tighter uppercase group-hover:text-blue-500 transition-colors">
+            {item}
+          </span>
+        </div>
+      </Link>
+    ))}
+
+    {/* Apply Now Butonu - Mobilde daha hafif shadow */}
     <div 
-  className={`mt-10 transition-all duration-700 
-    ${isMenuOpen ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}
-  style={{ transitionDelay: isMenuOpen ? '450ms' : '0ms' }} // Linklerden hemen sonra fırlasın
->
-  <Link 
-    href="/apply" 
-    onClick={() => setIsMenuOpen(false)}
-    className="group relative inline-flex items-center justify-center px-12 py-5 overflow-hidden font-black tracking-[0.3em] text-white uppercase transition-all duration-300 bg-blue-600 rounded-2xl hover:bg-blue-700 hover:ring-4 hover:ring-blue-500/30 hover:scale-105 active:scale-95 shadow-[0_20px_50px_rgba(37,99,235,0.3)]"
-  >
-    {/* Parlama Efekti */}
-    <div className="absolute inset-0 w-full h-full bg-gradient-to-r from-transparent via-white/20 to-transparent -translate-x-full group-hover:animate-[shimmer_1.5s_infinite]" />
-    
-    <span className="relative">Apply Now</span>
-    
-    {/* Küçük Ok İkonu */}
-    <svg 
-      className="relative w-5 h-5 ml-3 transition-transform duration-300 group-hover:translate-x-2" 
-      fill="none" 
-      stroke="currentColor" 
-      viewBox="0 0 24 24"
+      className={`mt-8 transition-all duration-500
+        ${isMenuOpen ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+      style={{ transitionDelay: isMenuOpen ? '400ms' : '0ms' }}
     >
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="3" d="M13 7l5 5m0 0l-5 5m5-5H6" />
-    </svg>
-  </Link>
-</div>
+      <Link 
+        href="/apply" 
+        onClick={() => setIsMenuOpen(false)}
+        className="group relative inline-flex items-center justify-center px-10 py-4 overflow-hidden font-black tracking-[0.2em] text-white uppercase transition-all duration-300 bg-blue-600 rounded-xl active:scale-95"
+      >
+        <span className="relative z-10 text-[12px]">Apply Now</span>
+        <div className="absolute inset-0 bg-gradient-to-r from-blue-700 to-blue-500" />
+      </Link>
+    </div>
   </div>
 
   {/* Alt Bilgi */}
-  <div className={`absolute bottom-12 left-1/2 -translate-x-1/2 transition-all duration-700 
-    ${isMenuOpen ? 'opacity-100' : 'opacity-0'}`}
-    style={{ transitionDelay: isMenuOpen ? '500ms' : '0ms' }}
+  <div className={`absolute bottom-10 left-1/2 -translate-x-1/2 transition-opacity duration-500 
+    ${isMenuOpen ? 'opacity-40' : 'opacity-0'}`}
   >
-    <span className="text-[10px] font-black tracking-[0.8em] text-blue-500/50 uppercase">
+    <span className="text-[8px] font-black tracking-[0.6em] text-blue-500 uppercase">
       Arena MUN '26
     </span>
   </div>

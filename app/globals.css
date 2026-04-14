@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+:root {
+  /* Arena MUN Renk Paleti */
+  --arena-navy: #0a111a;        /* Çok koyu lacivert (Arka plan) */
+  --arena-blue: #1e3a8a;        /* Kurumsal MUN mavisi */
+  --arena-gold: #d4af37;        /* Premium detaylar için altın rengi */
+  --foreground: #f8fafc;        /* Neredeyse beyaz (Yazılar için) */
+  
+  --background: var(--arena-navy);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-arena-gold: var(--arena-gold);
+  --color-arena-blue: var(--arena-blue);
+}
+
+/* Karanlık mod zaten varsayılanımız ama garantiye alalım */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #050a0f; /* Daha derin bir siyah-lacivert */
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  /* MUN sitelerinde Inter veya Poppins daha ciddi durur ama Arial'i de temizledik */
+  font-family: 'Inter', system-ui, sans-serif;
+  
+  /* Arka plana çok hafif bir derinlik katalım */
+  background-image: 
+    radial-gradient(circle at 50% -20%, #1e3a8a33 0%, transparent 50%),
+    radial-gradient(circle at 0% 100%, #0a111a 0%, transparent 40%);
+  background-attachment: fixed;
+}
+
+/* Seçilen metin rengi Arena Gold olsun, şık durur */
+::selection {
+  background-color: var(--arena-gold);
+  color: var(--arena-navy);
+}

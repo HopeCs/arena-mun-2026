@@ -45,13 +45,13 @@ export default function OurTeams() {
   ];
 
   const departmentalHeads = [
-    { ad: "Bilge", soyad: "BAŞARDI", unvan: "Head of PR", foto: "/resim/bilge.jpeg" },
+    { ad: "Bİlge", soyad: "BAŞARDI", unvan: "Head of PR", foto: "/resim/bilge.jpeg" },
     { ad: "Alperen", soyad: "ÇİFCİ", unvan: "Head of Media", foto: "/resim/apo.jpeg" },
     { ad: "Amine Zülal Berkcan & Zehra KABAK", soyad: "PRESS TEAM", unvan: "Co-Head of Press", foto: "/resim/press.jpeg" },
-    { ad: "Fatih", soyad: "ALTAY", unvan: "Head of Finance", foto: "/resim/fatih.jpeg" },
+    { ad: "Fatİh", soyad: "ATALAY", unvan: "Head of Finance", foto: "/resim/fatih.jpeg" },
     { ad: "Egemen", soyad: "TEKİN", unvan: "Head of Logistics", foto: "/resim/egemen.jpeg" },
     { ad: "Furkan", soyad: "EZEN", unvan: "Head of Security", foto: "/resim/furkan.jpeg" },
-    { ad: "İdil", soyad: "TÜRK", unvan: "Head of Admin", foto: "/resim/idil.jpeg" }
+    { ad: "İdİl", soyad: "TÜRK", unvan: "Head of Admin", foto: "/resim/idil.jpeg" }
   ];
 
   return (

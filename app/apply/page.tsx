@@ -80,7 +80,7 @@ export default function ApplyPage() {
           <div className="group relative bg-blue-600 p-1 rounded-[3rem] transition-all duration-500 hover:scale-[1.02]">
             <div className="bg-[#0a111a] rounded-[2.8rem] p-10 h-full flex flex-col items-center text-center">
                 <div className="bg-blue-600 text-white text-[10px] font-black px-4 py-1.5 rounded-full mb-8 tracking-[0.3em] uppercase">Recommended</div>
-                <h3 className="text-4xl font-black mb-4 uppercase tracking-tighter">Early <br/> <span className="text-blue-500">Access</span></h3>
+                <h3 className="text-4xl font-black mb-4 uppercase tracking-tighter">Early <br/> <span className="text-blue-500">Application</span></h3>
                 <p className="text-white/40 text-xs leading-relaxed mb-10 font-medium">Be the first to secure your spot with advantageous registration fees.</p>
                 <div className="w-full h-px bg-white/5 mb-10" />
                 <ul className="text-[10px] space-y-4 mb-12 text-left w-full font-black tracking-widest text-white/60">

@@ -34,7 +34,7 @@ export default function Committees() {
     { ad: "US Criminal Court", tamAd: "United States Federal Criminal Court", tag: "Legal", resim: "/resim/uscriminal.jpeg" },
     { ad: "HCC", tamAd: "Historical Crisis Committee", tag: "Historical Crisis", resim: "/resim/hcc.jpeg" },
     { ad: "DPO", tamAd: "Department of Peace Operations", tag: "Peacekeeping", resim: "/resim/dpo.jpeg" },
-    { ad: "F-JCC", tamAd: "Fantastic Joint Crisis Committee", tag: "Advanced Crisis", resim: "/resim/f-jcc.jpeg" },
+    { ad: "F-JCC", tamAd: "Fictional Joint Crisis Committee", tag: "Advanced Crisis", resim: "/resim/f-jcc.jpeg" },
     { ad: "N.A.B", tamAd: "National Assembly of Bulgaria", tag: "Regional Body", resim: "/resim/nab.jpeg" }
   ];
 

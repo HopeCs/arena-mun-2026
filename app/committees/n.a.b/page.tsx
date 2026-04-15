@@ -121,9 +121,6 @@ export default function NABDetail() {
                     State Policies on Ethnic Minorities: <br className="md:hidden"/> Migration, Assimilation, and National Cohesion
                   </p>
                 </div>
-                <p className="text-white/60 text-xl md:text-2xl leading-relaxed font-light italic border-t border-white/10 pt-10">
-                  Join the legislative debate on one of Bulgaria's most complex historical and social challenges. Delegates will deliberate on legal frameworks, human rights, and the balance between national identity and minority rights.
-                </p>
               </div>
             </div>
 

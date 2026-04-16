@@ -105,7 +105,31 @@ export default function USCriminalCourtDetail() {
               Back to Committees
             </Link>
           </div>
+{/* SPECIAL RULES ALERT */}
+<div className="mt-16 bg-amber-500/10 border border-amber-500/20 p-8 md:p-12 rounded-[3rem] backdrop-blur-3xl relative overflow-hidden group">
+  {/* Sol Kenar Vurgusu */}
+  <div className="absolute top-0 left-0 w-2 h-full bg-amber-500" />
+  
+  <div className="flex flex-col md:flex-row items-center gap-8 relative z-10">
+    {/* İkon */}
+    <div className="w-16 h-16 shrink-0 bg-amber-500 rounded-2xl flex items-center justify-center shadow-[0_0_30px_rgba(245,158,11,0.3)] rotate-3">
+      <svg className="w-8 h-8 text-black" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
+      </svg>
+    </div>
 
+    <div className="text-center md:text-left">
+      <h4 className="text-amber-500 font-black uppercase tracking-[0.4em] text-[12px] mb-2">Important Notice</h4>
+      <h3 className="text-2xl md:text-3xl font-black uppercase tracking-tighter text-white mb-4">Special Rules of Procedure</h3>
+      <p className="text-white/60 text-base md:text-lg leading-relaxed font-medium">
+        This committee follows a <span className="text-amber-500 font-bold">different version</span> of Rules of Procedure than other committees. 
+        The specific rules will be shared later with the study guide. It is crucial for all applicants 
+        to read and understand these rules before applying.
+      </p>
+    </div>
+  </div>
+</div>
+<br></br>
           <div className="grid lg:grid-cols-3 gap-16 mb-48 items-start">
             <div className="lg:col-span-2 space-y-12">
               <div className="bg-white/[0.02] border border-white/5 p-12 md:p-20 rounded-[4rem] backdrop-blur-3xl relative overflow-hidden group hover:border-blue-500/30 transition-colors duration-700">

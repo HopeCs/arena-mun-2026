@@ -67,7 +67,7 @@ export default function USCriminalCourtDetail() {
       {/* 2. HERO SECTION */}
       <section className="relative z-10 h-screen flex flex-col items-center justify-center text-center px-6">
         <div className="relative">
-          <span className="text-blue-500 font-bold text-[10px] uppercase tracking-[1em] mb-4 block animate-pulse">Federal Legal Committee</span>
+          <span className="text-blue-500 font-bold text-[10px] uppercase tracking-[1em] mb-4 block animate-pulse">Federal Court Committee</span>
           <h1 className="text-7xl md:text-[10rem] font-black tracking-tighter uppercase leading-[0.75] mb-12 drop-shadow-[0_0_80px_rgba(59,130,246,0.3)]">
             CRIMINAL <br />
             <span className="text-transparent" style={{ WebkitTextStroke: '2px #3b82f6' }}>COURT</span>

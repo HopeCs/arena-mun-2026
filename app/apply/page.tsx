@@ -74,35 +74,47 @@ export default function ApplyPage() {
 
       {/* APPLY KARTLARI */}
       <section className="relative z-10 max-w-7xl mx-auto px-6 pb-32">
-        <div className="grid lg:grid-cols-3 gap-8">
-          {/* Kartlar burada (Senin kodunla aynı) */}
-          {/* EARLY APP (AÇIK) */}
-          <div className="group relative bg-blue-600 p-1 rounded-[3rem] transition-all duration-500 hover:scale-[1.02]">
-            <div className="bg-[#0a111a] rounded-[2.8rem] p-10 h-full flex flex-col items-center text-center">
-                <div className="bg-blue-600 text-white text-[10px] font-black px-4 py-1.5 rounded-full mb-8 tracking-[0.3em] uppercase">Recommended</div>
-                <h3 className="text-4xl font-black mb-4 uppercase tracking-tighter">Early <br/> <span className="text-blue-500">Application</span></h3>
-                <p className="text-white/40 text-xs leading-relaxed mb-10 font-medium">Be the first to secure your spot with advantageous registration fees.</p>
-                <div className="w-full h-px bg-white/5 mb-10" />
-                <ul className="text-[10px] space-y-4 mb-12 text-left w-full font-black tracking-widest text-white/60">
-                    <li className="flex items-center gap-3"><span className="text-blue-500">●</span> LOWER FEES</li>
-                    <li className="flex items-center gap-3"><span className="text-blue-500">●</span> PRIORITY COMMITTEE ASSIGNMENT</li>
-                </ul>
-                <Link href="https://docs.google.com/forms/d/e/1FAIpQLSdDzCKrHmHoDARwVdWThzY9kqKEjA13H2Jadpeyksx5y-bORQ/viewform" className="mt-auto w-full bg-blue-600 text-white py-5 rounded-2xl font-black uppercase tracking-widest text-[11px] hover:bg-white hover:text-black transition-all">Apply Now</Link>
-            </div>
-          </div>
-          {/* Diğer kilitli kartlar... */}
-          <div className="relative bg-white/[0.02] border border-white/5 p-10 rounded-[3rem] flex flex-col items-center text-center opacity-60 grayscale">
-            <div className="absolute top-8 right-8 bg-white/5 px-4 py-2 rounded-xl text-[9px] font-black uppercase tracking-widest">Coming Soon</div>
-            <h3 className="text-4xl font-black mb-4 uppercase tracking-tighter mt-12">Individual <br/> <span className="text-white/20">Apply</span></h3>
-            <button disabled className="mt-auto w-full bg-white/5 text-white/20 py-5 rounded-2xl font-black uppercase tracking-widest text-[11px] cursor-not-allowed">Locked</button>
-          </div>
-          <div className="relative bg-white/[0.02] border border-white/5 p-10 rounded-[3rem] flex flex-col items-center text-center opacity-60 grayscale">
-            <div className="absolute top-8 right-8 bg-white/5 px-4 py-2 rounded-xl text-[9px] font-black uppercase tracking-widest">Coming Soon</div>
-            <h3 className="text-4xl font-black mb-4 uppercase tracking-tighter mt-12">Delegation <br/> <span className="text-white/20">Apply</span></h3>
-            <button disabled className="mt-auto w-full bg-white/5 text-white/20 py-5 rounded-2xl font-black uppercase tracking-widest text-[11px] cursor-not-allowed">Locked</button>
-          </div>
-        </div>
-      </section>
+  <div className="grid lg:grid-cols-3 gap-8">
+    
+    {/* EARLY APP (KAPALI / EXPIRED) */}
+    <div className="relative bg-white/[0.02] border border-white/5 p-10 rounded-[3rem] flex flex-col items-center text-center opacity-40 grayscale transition-all duration-500">
+      <div className="absolute top-8 right-8 bg-red-500/10 text-red-500 px-4 py-2 rounded-xl text-[9px] font-black uppercase tracking-widest border border-red-500/20">Expired</div>
+      <h3 className="text-4xl font-black mb-4 uppercase tracking-tighter mt-12 text-white/40">Early <br/> <span className="text-white/10">Application</span></h3>
+      <p className="text-white/20 text-xs leading-relaxed mb-10 font-medium text-center">Early registration period has ended. Please use individual or delegation forms.</p>
+      <button disabled className="mt-auto w-full bg-white/5 text-white/10 py-5 rounded-2xl font-black uppercase tracking-widest text-[11px] cursor-not-allowed">Closed</button>
+    </div>
+
+    {/* INDIVIDUAL APPLY (AÇIK) */}
+    <div className="group relative bg-blue-600 p-1 rounded-[3rem] transition-all duration-500 hover:scale-[1.02]">
+      <div className="bg-[#0a111a] rounded-[2.8rem] p-10 h-full flex flex-col items-center text-center">
+        <div className="bg-blue-600 text-white text-[10px] font-black px-4 py-1.5 rounded-full mb-8 tracking-[0.3em] uppercase">Now Open</div>
+        <h3 className="text-4xl font-black mb-4 uppercase tracking-tighter">Delegate <br/> <span className="text-blue-500">Application</span></h3>
+        <p className="text-white/40 text-xs leading-relaxed mb-10 font-medium">Apply as a single delegate and represent your country in the arena.</p>
+        <div className="w-full h-px bg-white/5 mb-10" />
+        <ul className="text-[10px] space-y-4 mb-12 text-left w-full font-black tracking-widest text-white/60">
+          <li className="flex items-center gap-3"><span className="text-blue-500">●</span> SINGLE REGISTRATION</li>
+          <li className="flex items-center gap-3"><span className="text-blue-500">●</span> STANDARD COMMITTEE SELECTION</li>
+        </ul>
+        {/* BURAYA INDIVIDUAL FORM LİNKİNİ KOY AGA */}
+        <Link href="https://forms.gle/ocyeoHhCwJJLWdsg8" className="mt-auto w-full bg-blue-600 text-white py-5 rounded-2xl font-black uppercase tracking-widest text-[11px] hover:bg-white hover:text-black transition-all text-center">Apply Now</Link>
+      </div>
+    </div>
+
+    {/* DELEGATION APPLY (AÇIK) */}
+    <div className="group relative bg-white/[0.03] border border-white/10 p-10 rounded-[3rem] transition-all duration-500 hover:scale-[1.02] hover:bg-white/[0.05] flex flex-col items-center text-center">
+      <div className="bg-white/10 text-white text-[10px] font-black px-4 py-1.5 rounded-full mb-8 tracking-[0.3em] uppercase">Now Open</div>
+      <h3 className="text-4xl font-black mb-4 uppercase tracking-tighter">Delegation <br/> <span className="text-blue-500">Application</span></h3>
+      <p className="text-white/40 text-xs leading-relaxed mb-10 font-medium">Register as a group and strengthen your team's presence.</p>
+      <div className="w-full h-px bg-white/5 mb-10" />
+      <ul className="text-[10px] space-y-4 mb-12 text-left w-full font-black tracking-widest text-white/60">
+        <li className="flex items-center gap-3"><span className="text-blue-500">●</span> GROUP DISCOUNTS</li>
+      </ul>
+      {/* BURAYA DELEGATION FORM LİNKİNİ KOY AGA */}
+      <Link href="https://forms.gle/MstbFBeNA1rtyjoj6" className="mt-auto w-full bg-white text-black py-5 rounded-2xl font-black uppercase tracking-widest text-[11px] hover:bg-blue-600 hover:text-white transition-all text-center">Apply as Group</Link>
+    </div>
+
+  </div>
+</section>
 
        {/* 5. FOOTER */}
       <footer className="relative z-20 pt-32 pb-12 border-t border-white/5 bg-black/80 backdrop-blur-2xl overflow-hidden">

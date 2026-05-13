@@ -124,25 +124,46 @@ export default function NABDetail() {
               </div>
             </div>
 
-             {/* STUDY GUIDE BOX */}
-<div className="sticky top-32 bg-blue-600 p-14 rounded-[4rem] flex flex-col items-center text-center gap-8 shadow-[0_40px_80px_rgba(37,99,235,0.25)]">
-  <div className="w-20 h-20 bg-white rounded-3xl flex items-center justify-center rotate-6 shadow-2xl">
-    {/* İkon aynı kalabilir veya PDF ikonu koyabilirsin */}
-    <svg className="w-10 h-10 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
-    </svg>
-  </div>
-  <h3 className="text-2xl font-black uppercase tracking-[0.2em]">Study <br/> Guide</h3>
-  
-  {/* BURAYI GÜNCELLEDİK AGA */}
-  <a 
-    href="/guides/NAB.pdf" 
-    download="ArenaMUN_NAB_Study_Guide.pdf"
-    className="w-full bg-black text-white py-6 rounded-2xl font-black uppercase tracking-widest text-[11px] hover:bg-white hover:text-black transition-all text-center"
-  >
-    Download Now
-  </a>
-</div>
+            {/* SAĞ PANEL: DOSYALAR (STUDY GUIDE, ROP & CHARACTER SHEET) */}
+            <div className="flex flex-col gap-8 sticky top-32">
+              
+              {/* 1. STUDY GUIDE KUTUSU */}
+              <div className="bg-blue-600 p-12 rounded-[4rem] flex flex-col items-center text-center gap-8 shadow-[0_40px_80px_rgba(37,99,235,0.25)]">
+                <div className="w-20 h-20 bg-white rounded-3xl flex items-center justify-center rotate-6 shadow-2xl">
+                  <svg className="w-10 h-10 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                  </svg>
+                </div>
+                <h3 className="text-2xl font-black uppercase tracking-[0.2em]">Study <br/> Guide</h3>
+                <a 
+                  href="/guides/NAB.pdf" 
+                  download="ArenaMUN_NAB_Study_Guide.pdf"
+                  className="w-full bg-black text-white py-6 rounded-2xl font-black uppercase tracking-widest text-[11px] hover:bg-white hover:text-black transition-all text-center"
+                >
+                  Download Now
+                </a>
+              </div>
+
+              {/* 2. CHARACTER SHEET KUTUSU (YENİ) */}
+              <div className="bg-white/[0.05] border border-blue-500/30 p-10 rounded-[3.5rem] flex flex-col items-center text-center gap-6 backdrop-blur-3xl shadow-xl relative overflow-hidden group">
+                {/* Arkada hafif bir parlama efekti */}
+                <div className="absolute -top-10 -right-10 w-32 h-32 bg-blue-500/10 blur-[50px] group-hover:bg-blue-500/20 transition-all" />
+                
+                <div className="w-16 h-16 bg-white text-blue-600 rounded-2xl flex items-center justify-center rotate-3 border border-white/10 shadow-lg">
+                  <svg className="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
+                  </svg>
+                </div>
+                <h3 className="text-xl font-black uppercase tracking-[0.2em] text-white">Character <br/> Sheet</h3>
+                <a 
+                  href="/guides/NAB CHARACTER SHEET.pdf" 
+                  download="ArenaMUN_NAB_Character_Sheet.pdf"
+                  className="w-full bg-blue-600 text-white py-5 rounded-2xl font-black uppercase tracking-widest text-[10px] hover:bg-white hover:text-blue-600 transition-all text-center"
+                >
+                  Get Characters
+                </a>
+              </div>
+            </div>
           </div>
 
           {/* BOARD SECTION */}

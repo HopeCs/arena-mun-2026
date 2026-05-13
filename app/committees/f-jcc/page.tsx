@@ -92,38 +92,56 @@ export default function FJCCDetail() {
       </section>
 
       {/* 3. KOMİTE İÇERİĞİ */}
-      <section className="relative z-20 pb-32 pt-24 bg-[#0a111a]">
-        
-        {/* ARKA PLAN DESENİ (BORU) - BURASI EKLENDİ */}
-        <div className="absolute inset-0 z-0 opacity-[0.03] pointer-events-none overflow-hidden">
-          <Image src="/resim.png" alt="pattern" fill className="object-cover scale-110" />
+<section className="relative z-20 pb-32 pt-24 bg-[#0a111a]">
+  {/* ARKA PLAN DESENİ */}
+  <div className="absolute inset-0 z-0 opacity-[0.03] pointer-events-none overflow-hidden">
+    <Image src="/resim.png" alt="pattern" fill className="object-cover scale-110" />
+  </div>
+
+  <div className="max-w-7xl mx-auto px-6 relative z-10">
+    <div className="mb-20">
+      <Link href="/committees" className="group inline-flex items-center gap-4 text-white/30 hover:text-blue-500 transition-all text-[10px] font-black uppercase tracking-[0.4em]">
+        <span className="bg-white/5 w-10 h-10 flex items-center justify-center rounded-full group-hover:bg-blue-600 group-hover:text-white transition-all scale-110">←</span>
+        Back to Committees
+      </Link>
+    </div>
+
+    {/* BURAYI DEĞİŞTİRDİK: Grid yapısını 3 kolona böldük */}
+    <div className="grid lg:grid-cols-3 gap-16 mb-48 items-start">
+      <div className="lg:col-span-2 space-y-12">
+        <div className="bg-white/[0.02] border border-white/5 p-12 md:p-20 rounded-[4rem] backdrop-blur-3xl shadow-2xl relative overflow-hidden group">
+          <div className="absolute top-0 left-0 w-2 h-full bg-blue-600" />
+          <div className="mb-10 text-center md:text-left">
+            <h2 className="text-4xl md:text-8xl font-black leading-[0.9] uppercase tracking-tighter italic">
+              BATTLE OF <br/> <span className="text-blue-500">HOGWARTS</span>
+            </h2>
+            <p className="text-blue-500/60 font-bold text-[11px] md:text-sm uppercase tracking-[0.8em] mt-4 ml-1">
+              The Second Wizarding War
+            </p>
+          </div>
+          <div className="text-white/40 text-lg md:text-2xl leading-relaxed border-t border-white/10 pt-10 font-light italic text-center md:text-left">
+            The final battle of the Second Wizarding War has begun. Delegates will take their places in the most critical decision-making moments of the wizarding world.
+          </div>
         </div>
+      </div>
 
-        <div className="max-w-7xl mx-auto px-6 relative z-10">
-          
-          <div className="mb-20">
-            <Link href="/committees" className="group inline-flex items-center gap-4 text-white/30 hover:text-blue-500 transition-all text-[10px] font-black uppercase tracking-[0.4em]">
-              <span className="bg-white/5 w-10 h-10 flex items-center justify-center rounded-full group-hover:bg-blue-600 group-hover:text-white transition-all scale-110">←</span>
-              Back to Committees
-            </Link>
-          </div>
-
-          <div className="max-w-5xl mx-auto space-y-12 mb-48">
-            <div className="bg-white/[0.02] border border-white/5 p-12 md:p-20 rounded-[4rem] backdrop-blur-3xl shadow-2xl relative overflow-hidden group">
-              <div className="absolute top-0 left-0 w-2 h-full bg-blue-600" />
-              <div className="mb-10 text-center md:text-left">
-                <h2 className="text-4xl md:text-8xl font-black leading-[0.9] uppercase tracking-tighter italic">
-                  BATTLE OF <br/> <span className="text-blue-500">HOGWARTS</span>
-                </h2>
-                <p className="text-blue-500/60 font-bold text-[11px] md:text-sm uppercase tracking-[0.8em] mt-4 ml-1">
-                  The Second Wizarding War
-                </p>
-              </div>
-              <div className="text-white/40 text-lg md:text-2xl leading-relaxed border-t border-white/10 pt-10 font-light italic text-center md:text-left">
-                The final battle of the Second Wizarding War has begun. 
-              </div>
-            </div>
-          </div>
+      {/* YENİ EKLENEN SIDEBAR (İNDİRME KISMI) */}
+      <div className="sticky top-32 bg-blue-600 p-14 rounded-[4rem] flex flex-col items-center text-center gap-8 shadow-[0_40px_80px_rgba(37,99,235,0.25)]">
+        <div className="w-20 h-20 bg-white rounded-3xl flex items-center justify-center rotate-6 shadow-2xl">
+          <svg className="w-10 h-10 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+          </svg>
+        </div>
+        <h3 className="text-2xl font-black uppercase tracking-[0.2em]">Study <br/> Guide</h3>
+        <a 
+          href="/guides/F-JCC Study Guide.pdf" 
+          download="ArenaMUN_FJCC_Hogwarts_Guide.pdf"
+          className="w-full bg-black text-white py-6 rounded-2xl font-black uppercase tracking-widest text-[11px] hover:bg-white hover:text-black transition-all text-center"
+        >
+          Download Now
+        </a>
+      </div>
+    </div>
 
           {/* BOARD SECTION */}
           <div className="space-y-20 relative">

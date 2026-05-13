@@ -126,13 +126,44 @@ export default function USSenateDetail() {
               </div>
             </div>
 
-            <div className="sticky top-32 bg-blue-600 p-14 rounded-[4rem] flex flex-col items-center text-center gap-8 shadow-2xl">
-              <div className="w-20 h-20 bg-white rounded-3xl flex items-center justify-center rotate-6 shadow-xl">
-                <svg className="w-10 h-10 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" /></svg>
-              </div>
-              <h3 className="text-2xl font-black uppercase tracking-[0.2em]">Study <br/> Guide</h3>
-              <a href="/guides/us-senate-guide.pdf" className="w-full bg-black text-white py-6 rounded-2xl font-black uppercase tracking-widest text-[11px] hover:bg-white hover:text-black transition-all">Download Now</a>
-            </div>
+            {/* STUDY GUIDE & ROP BOXES */}
+<div className="sticky top-32 space-y-6">
+  
+  {/* STUDY GUIDE BOX */}
+  <div className="bg-blue-600 p-10 rounded-[3rem] flex flex-col items-center text-center gap-6 shadow-[0_40px_80px_rgba(37,99,235,0.25)]">
+    <div className="w-16 h-16 bg-white rounded-2xl flex items-center justify-center rotate-6 shadow-2xl">
+      <svg className="w-8 h-8 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+      </svg>
+    </div>
+    <h3 className="text-xl font-black uppercase tracking-[0.2em]">Study <br/> Guide</h3>
+    <a 
+      href="/guides/USSENATE.pdf" 
+      download="ArenaMUN_USSENATE_Study_Guide.pdf"
+      className="w-full bg-black text-white py-5 rounded-xl font-black uppercase tracking-widest text-[10px] hover:bg-white hover:text-black transition-all text-center"
+    >
+      Download Now
+    </a>
+  </div>
+
+  {/* RULES OF PROCEDURE BOX (RoP) */}
+  <div className="bg-white/[0.03] border border-white/10 p-10 rounded-[3rem] flex flex-col items-center text-center gap-6 backdrop-blur-3xl">
+    <div className="w-16 h-16 bg-blue-600/20 rounded-2xl flex items-center justify-center -rotate-6 border border-blue-500/30">
+      <svg className="w-8 h-8 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+      </svg>
+    </div>
+    <h3 className="text-xl font-black uppercase tracking-[0.2em] text-white/80">Rules of <br/> Procedure</h3>
+    <a 
+      href="/guides/USSENATEROP.pdf" 
+      download="ArenaMUN_Rules_Of_Procedure.pdf"
+      className="w-full bg-blue-600 text-white py-5 rounded-xl font-black uppercase tracking-widest text-[10px] hover:bg-white hover:text-blue-600 transition-all text-center"
+    >
+      Download Rop
+    </a>
+  </div>
+
+</div>
           </div>
 
           {/* THE BOARD */}

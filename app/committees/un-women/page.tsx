@@ -130,13 +130,25 @@ export default function UNWomenDetail() {
             </div>
 
             {/* DOWNLOAD BOX */}
-            <div className="sticky top-32 bg-blue-600 p-14 rounded-[4rem] flex flex-col items-center text-center gap-8 shadow-[0_40px_80px_rgba(37,99,235,0.25)]">
-              <div className="w-20 h-20 bg-white rounded-3xl flex items-center justify-center rotate-6 shadow-2xl">
-                <svg className="w-10 h-10 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" /></svg>
-              </div>
-              <h3 className="text-2xl font-black uppercase tracking-[0.2em]">Study <br/> Guide</h3>
-              <a href="/guides/un-women-guide.pdf" className="w-full bg-black text-white py-6 rounded-2xl font-black uppercase tracking-widest text-[11px] hover:bg-white hover:text-black transition-all">Download Now</a>
-            </div>
+             {/* STUDY GUIDE BOX */}
+<div className="sticky top-32 bg-blue-600 p-14 rounded-[4rem] flex flex-col items-center text-center gap-8 shadow-[0_40px_80px_rgba(37,99,235,0.25)]">
+  <div className="w-20 h-20 bg-white rounded-3xl flex items-center justify-center rotate-6 shadow-2xl">
+    {/* İkon aynı kalabilir veya PDF ikonu koyabilirsin */}
+    <svg className="w-10 h-10 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+    </svg>
+  </div>
+  <h3 className="text-2xl font-black uppercase tracking-[0.2em]">Study <br/> Guide</h3>
+  
+  {/* BURAYI GÜNCELLEDİK AGA */}
+  <a 
+    href="/guides/UNWOMEN.pdf" 
+    download="ArenaMUN_UNWOMEN_Study_Guide.pdf"
+    className="w-full bg-black text-white py-6 rounded-2xl font-black uppercase tracking-widest text-[11px] hover:bg-white hover:text-black transition-all text-center"
+  >
+    Download Now
+  </a>
+</div>
           </div>
           {/* EKİP BÖLÜMÜ - DEV KARTLAR */}
           <div className="space-y-20 relative">
